@@ -1,0 +1,17 @@
+# AI 模型权重（SAM + CLIP，约 1.5GB，不随仓库分发）
+model_cache/
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 运行时复制到 backend 的账号库（初始演示库保留在 sql/ 目录）
+backend/wensu_users.db
+
+# 日志与系统文件
+*.log
+.DS_Store
+Thumbs.db

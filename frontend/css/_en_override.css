@@ -1,0 +1,34 @@
+/* ---------- English mode global font-size -2 units ---------- */
+/* Layer A: reduce root rem base from 16px to 14px (rem/clamp/% children auto -2px at base) */
+html[lang="en"] { font-size: 14px; }
+/* Layer B: absolute px font-size rules explicit override (-2px each) */
+html[lang="en"] body { font-size: 14px; } /* 16px */
+html[lang="en"] .hero-eyebrow { font-size: 9px; } /* 11px */
+html[lang="en"] .hero-year-num { font-size: 40px; } /* 42px */
+html[lang="en"] .hero-year-label { font-size: 9px; } /* 11px */
+html[lang="en"] .hero-stat .num { font-size: 22px; } /* 24px */
+html[lang="en"] .hero-stat .lbl { font-size: 9px; } /* 11px */
+html[lang="en"] .hero-info-desc { font-size: 13px; } /* 15px */
+html[lang="en"] .btn-hero { font-size: 12px; } /* 14px */
+html[lang="en"] .hero-360-deg { font-size: 22px; } /* 24px */
+html[lang="en"] .hero-360-label { font-size: 8px; } /* 10px */
+html[lang="en"] .hero-scroll-text { font-size: 8px; } /* 10px */
+html[lang="en"] .studio-zoom-btn { font-size: 12px; } /* 14px */
+html[lang="en"] .studio-zoom-label { font-size: 10px; } /* 12px */
+html[lang="en"] .studio-zoom-reset { font-size: 10px; } /* 12px */
+html[lang="en"] .heritage-stat-num { font-size: 30px; } /* 32px */
+html[lang="en"] .heritage-stat-label { font-size: 10px; } /* 12px */
+html[lang="en"] .heritage-archive-title { font-size: 34px; } /* 36px */
+html[lang="en"] /* 编辑器提示栏 */
+.customize-editor-hint { font-size: 10px; } /* 12px */
+html[lang="en"] /* 图层信息 */
+.customize-layer-info { font-size: 10px; } /* 12px */
+html[lang="en"] /* Fix1: 底部复制按钮 */
+.customize-btn-dup { font-size: 10px; } /* 12px */
+html[lang="en"] /* 3. 赛道名称 */
+.track-name { font-size: 18px; } /* 20px */
+html[lang="en"] /* 4. 英文副标题 */
+.track-en { font-size: 10px; } /* 12px */
+html[lang="en"] /* 5. 描述：2 行截断 */
+.track-desc { font-size: 12px; } /* 14px */
+html[lang="en"] .splash-subtitle { font-size: 12px; } /* 14px */
